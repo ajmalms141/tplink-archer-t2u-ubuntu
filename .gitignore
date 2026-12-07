@@ -1,0 +1,6 @@
+*.pcap
+*.pcapng
+*.cap
+*.csv
+*.log
+captures/
